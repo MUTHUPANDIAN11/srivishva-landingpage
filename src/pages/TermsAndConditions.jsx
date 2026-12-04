@@ -16,9 +16,9 @@ const CONFIG = {
 // Block types: string = paragraph, {ul}, {ol}, {note}. Use **bold** and {{configKey}} inline.
 const SECTIONS = [
   ["1. Introduction", [
-    "Welcome to the Sri Vishva Jewellers mobile application (“App”).",
-    "These Terms and Conditions (“Terms”) govern your access to and use of the Sri Vishva Jewellers mobile application, website and related digital gold services.",
-    "The application is operated by **Sri Vishva Jewellers** (“Company”, “we”, “our” or “us”), with technology development and maintenance services provided by **Alagu Tech Solutions** (“Technology Service Provider”).",
+    "Welcome to the Sri Vishva Jewellers mobile application .",
+    "These Terms and Conditions  govern your access to and use of the Sri Vishva Jewellers mobile application, website and related digital gold services.",
+    "The application is operated by **Sri Vishva Jewellers** , with technology development and maintenance services provided by **Alagu Tech Solutions** (“Technology Service Provider”).",
     "By downloading, accessing, registering or using this application, you acknowledge that you have read, understood and agreed to these Terms.",
     "If you do not agree with these Terms, please discontinue using the application."]],
   ["2. Eligibility", [
