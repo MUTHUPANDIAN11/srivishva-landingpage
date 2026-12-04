@@ -9,6 +9,8 @@ export default function Header() {
         <nav>
           <NavLink to="/" end>Home</NavLink>
           <NavLink to="/privacy-policy">Privacy policy</NavLink>
+          <NavLink to="/TermsAndConditions">TermsAndConditionss</NavLink>
+
         </nav>
       </div>
     </header>
